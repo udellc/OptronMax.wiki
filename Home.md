@@ -7,7 +7,7 @@ Open Max 8 Application so the support folders you need to place the support file
 You may want to create an account for authorization
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/00.DownloadMax.gif)
 
-## Download Optron Mini Repo:
+## Download Optron Max Package Repo:
 * Go to: [https://github.com/udellc/OptronMax](https://github.com/udellc/OptronMax)
 * Click the green button on the right to download the .zip of the repo.
 * Unzip
