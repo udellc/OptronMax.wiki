@@ -14,24 +14,12 @@ You may want to create an account for authorization
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/01.DownloadGithub.gif)
 
 
-Find these 4 folders in MaxMSP > Library:
-* Loom2
-* MPG
-* Optron
-* soundLib
+Find the Optron folder in the unzipped OptronMax repo and drag to
+(User) > Documents > Max 8 > Packages
 
-Drag above folders into the following folder on your computer: 
-
-(User) > Documents > Max 8 > Library 
-![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/02.MaxLib.gif)
+![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/02.MaxPackage.gif)
 
 ---
-Find the OptronMax folder in MaxMSP > Projects
-Drag OptronMax folder into:
-
-(User) > Documents > Max 8 > Projects
-![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/02b.MaxProj.gif)
-
 
 ## Download Java:
 Make sure java is installed, especially if you are a windows user. 
