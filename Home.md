@@ -57,3 +57,8 @@ You only need to download the VCP drivers.
 ## reStart and reOpen Max 8:
 * Quit Max, you may need to restart your computer too.
 * Reopen Max8
+
+## Go to the Optron Package Home Page:
+* Open Max8
+* Go to the top menu Extras > Optron > HelloWorld
+Image here
