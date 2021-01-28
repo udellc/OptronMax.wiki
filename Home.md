@@ -61,4 +61,4 @@ You only need to download the VCP drivers.
 ## Go to the Optron Package Home Page:
 * Open Max8
 * Go to the top menu Extras > Optron > HelloWorld
-Image here
+![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/07.PackageHomepage.gif)
