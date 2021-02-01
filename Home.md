@@ -1,6 +1,7 @@
 # Optron for Max, Installation Guide
 ## Download Max:
 Go to Cycling 74 and download the version for your operating system.
+[Download Max8](https://cycling74.com/downloads)
 
 Open Max 8 Application so the support folders you need to place the support files generate in your Documents folder.
 
