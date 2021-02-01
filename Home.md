@@ -22,7 +22,7 @@ Find the Optron folder in the unzipped OptronMax repo and drag to
 ---
 
 ## Download Java:
-Make sure java is installed, especially if you are a windows user. 
+Make sure java is installed, especially if you are a windows user. Version number may vary from the pic below. Latest Version is okay!
 
 Install Java here. [Java](https://www.java.com/en/download/manual.jsp)
 
