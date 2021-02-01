@@ -2,11 +2,10 @@
 ## Download Max:
 Go to Cycling 74 and download the version for your operating system.
 [Download Max8](https://cycling74.com/downloads)
- 
-
+  
 Open Max 8 Application. 
 The support folders (Max 8 > Library, Packages) will auto generate in your Documents folder.
- 
+  
 You may want to create an account for authorization
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/00.DownloadMax.gif)
 
