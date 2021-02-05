@@ -64,3 +64,10 @@ You only need to download the VCP drivers.
 * Open Max8
 * Go to the top menu Extras > Optron > HelloWorld
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/07.PackageHomepage.gif)
+
+## Open the Optron Mini App on the HelloWorld Home Page.
+Follow along with these YouTube Links
+* [Optron Mini App](https://youtu.be/N0boXMmhrAQ)
+* [DPAK Session 0](https://youtu.be/-jDralTxTtY)
+* [DPAK Session 1](https://youtu.be/QUroEy7eHUs)
+* [DPAK Session 2](https://youtu.be/WBVhErmEyLU)
