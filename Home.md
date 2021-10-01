@@ -1,5 +1,5 @@
 # Optron for Max, Installation Guide
-## Download Max:
+## 01. Download Max:
 Go to Cycling 74 and download the version for your operating system.
 [Download Max8](https://cycling74.com/downloads)
   
@@ -9,7 +9,7 @@ The support folders (Max 8 > Library, Packages) will auto generate in your Docum
 You may want to create an account for authorization
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/00.DownloadMax.gif)
 
-## Download Optron Max Package Repo:
+## 02. Download Optron Max Package Repo:
 * Go to: [https://github.com/udellc/OptronMax](https://github.com/udellc/OptronMax)
 * Click the green button on the right to download the .zip of the repo.
 * Unzip
@@ -23,7 +23,7 @@ Find the Optron folder in the unzipped OptronMax repo and drag to
 
 ---
 
-## Download Java:
+## 03. Download Java:
 Make sure java is installed, especially if you are a windows user. Version number may vary from the pic below. Latest Version is okay!
 
 Install Java here. [Java](https://www.java.com/en/download/manual.jsp)
@@ -32,7 +32,7 @@ Install Java here. [Java](https://www.java.com/en/download/manual.jsp)
 
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/04.javainstall.gif)
 
-## Download Java Virtual Machine (JDK):
+## 04. Download Java Virtual Machine (JDK):
 Even if you installed Java above, you still need to do the following:
 In a google search, type in: "download oracle java"
 Click Java SE Downloads
@@ -42,7 +42,7 @@ Choose the operating system that matches your computer and download.
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/05.jdk.gif)
 
 
-## Download the FTDI VCP drivers (virtual com port)
+## 05. Download the FTDI VCP drivers (virtual com port)
 [https://ftdichip.com/drivers/vcp-drivers/](https://ftdichip.com/drivers/vcp-drivers/)
 
 Don't download the D2xx drivers.
@@ -51,16 +51,16 @@ You only need to download the VCP drivers.
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/06.ftdiVCP.gif)
 
 
-## Download Link Tools:
+## 06. Download Link Tools:
 * From the Max 8 application, look for the menu item File > Show Package manager
 * Top right corner, type “link” in the search bar
 * Install Link by Cycling ‘74
 
-## reStart and reOpen Max 8:
+## 07. reStart and reOpen Max 8:
 * Quit Max, you may need to restart your computer too.
 * Reopen Max8
 
-## Go to the Optron Package Home Page:
+## 08. Go to the Optron Package Home Page:
 * Open Max8
 * Go to the top menu Extras > Optron > HelloWorld
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/07.PackageHomepage.gif)
