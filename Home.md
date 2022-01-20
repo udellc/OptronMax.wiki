@@ -60,14 +60,11 @@ You only need to download the VCP drivers.
 * Quit Max, you may need to restart your computer too.
 * Reopen Max8
 
-## 08. Go to the Optron Package Home Page:
-* Open Max8
-* Go to the top menu Extras > Optron > HelloWorld
-![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/07.PackageHomepage.gif)
+## 08. Go to the AirGlow Package Home Page:
+* Open Max8; then in the Max8 Application
+* Go to the top menu Extras > AirGlow > _OptronAirGlow
 
-## Open the Optron Mini App on the HelloWorld Home Page.
+## Learn to use your AirGlow
 Follow along with these YouTube Links
-* [Optron Mini App](https://youtu.be/N0boXMmhrAQ)
-* [DPAK Robot Session 0](https://youtu.be/-jDralTxTtY)
-* [DPAK Robot Session 1](https://youtu.be/QUroEy7eHUs)
-* [DPAK Robot Session 2](https://youtu.be/WBVhErmEyLU)
+* [AirGlow Instruments](https://www.youtube.com/playlist?list=PLy6Gm3sDjldz9mTe8rkBiZAN7DpB0zQQv)
+* [AirGlow Tutorials](https://www.youtube.com/playlist?list=PLy6Gm3sDjldxbV0YTaqkAL8w_s8nUqQSa)
