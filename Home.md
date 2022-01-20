@@ -6,7 +6,7 @@ Go to Cycling 74 and download the version for your operating system.
 Open Max 8 Application. 
 The support folders (Max 8 > Library, Packages) will auto generate in your Documents folder.
   
-You may want to create an account for authorization
+You may want to create an account for authorization. Authorization and purchasing Max is not required to use many of the Airglow features and functions. To save custom configurations requires a free trial version or authorized copy of Max.
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/00.DownloadMax.gif)
 
 ## 02. Download Optron Max Package Repo:
