@@ -41,6 +41,8 @@ Choose the operating system that matches your computer and download.
 [Direct Link](https://www.oracle.com/java/technologies/javase-jdk14-downloads.html)
 ![Alt Text](https://github.com/udellc/OptronMax/blob/main/pics/Installation/05.jdk.gif)
 
+Note, for Windows users, some have needed to install a different version called [X64 JRE 8u321](https://download.oracle.com/otn/java/jdk/8u311-b11/4d5417147a92418ea8b615e228bb6935/jre-8u311-windows-x64.exe). 
+
 
 ## 05. Download the FTDI VCP drivers (virtual com port)
 [https://ftdichip.com/drivers/vcp-drivers/](https://ftdichip.com/drivers/vcp-drivers/)
