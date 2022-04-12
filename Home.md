@@ -1,4 +1,7 @@
 # Optron for Max, Installation Guide
+## 00. Unboxing
+[Watch this Unboxing Video](https://youtu.be/mZv0cv_nWOU)
+
 ## 01. Download Max:
 Go to Cycling 74 and download the version for your operating system.
 [Download Max8](https://cycling74.com/downloads)
