@@ -1,6 +1,6 @@
 # Optron for Max, Installation Guide
 ## 00. Unboxing
-[Watch this Unboxing Video](https://youtu.be/mZv0cv_nWOU)
+[Watch this Unboxing Video](https://youtu.be/1xu-BMOgyec)
 
 Then follow the guide below and/or watch this
 
