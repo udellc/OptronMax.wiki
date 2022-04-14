@@ -4,7 +4,7 @@
 
 Then follow the guide below and/or watch this
 
-[Getting Started] (https://youtu.be/lpXNYHDkTV0) video.
+[Getting Started](https://youtu.be/lpXNYHDkTV0) video.
 
 ## 01. Download Max:
 Go to Cycling 74 and download the version for your operating system.
