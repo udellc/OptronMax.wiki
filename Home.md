@@ -71,5 +71,6 @@ You only need to download the VCP drivers.
 
 ## Learn to use your AirGlow
 Follow along with these YouTube Links
+* [AirGlow Performance App, Start Here](https://youtu.be/M0t3bZooqCY)
 * [AirGlow Instruments](https://www.youtube.com/playlist?list=PLy6Gm3sDjldz9mTe8rkBiZAN7DpB0zQQv)
 * [AirGlow Tutorials](https://www.youtube.com/playlist?list=PLy6Gm3sDjldxbV0YTaqkAL8w_s8nUqQSa)
